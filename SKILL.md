@@ -22,6 +22,17 @@ Three layers:
 2. **Don't drift** — keywords keep it on-topic
 3. **Don't bore** — agent picks what's actually worth reading
 
+## Jarvis Python Variant
+
+A Python-based variant is also available under `examples/jarvis-python/`.
+It demonstrates:
+
+- 50% venture/startup weighting
+- post-send local archive writes
+- optional static-site rebuild + git commit/push
+
+Use it when you want a more opinionated workflow than the shell example.
+
 ## Quick Start
 
 ### 1. Create feed list

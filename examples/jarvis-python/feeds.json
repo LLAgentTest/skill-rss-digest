@@ -1,0 +1,186 @@
+{
+  "bucket_targets": {
+    "venture": 0.5,
+    "tech-depth": 0.25,
+    "industry-tools": 0.17,
+    "security": 0.08
+  },
+  "max_per_feed": 2,
+  "bucket_labels": {
+    "venture": "Venture / Startups",
+    "tech-depth": "Tech Depth",
+    "industry-tools": "Industry / Tools",
+    "security": "Security"
+  },
+  "digest_structure": [
+    "venture",
+    "tech-depth",
+    "industry-tools",
+    "security"
+  ],
+  "keyword_boosts": {
+    "venture": [
+      "startup",
+      "funding",
+      "seed",
+      "series a",
+      "series b",
+      "vc",
+      "venture",
+      "founder",
+      "go to market",
+      "gtm",
+      "product market fit",
+      "acquisition",
+      "growth",
+      "launch",
+      "y combinator",
+      "demo day",
+      "benchmark",
+      "saas"
+    ],
+    "tech-depth": [
+      "architecture",
+      "systems",
+      "infra",
+      "compiler",
+      "database",
+      "benchmark",
+      "latency",
+      "performance",
+      "distributed",
+      "open source",
+      "protocol",
+      "runtime"
+    ],
+    "industry-tools": [
+      "tool",
+      "workflow",
+      "platform",
+      "product",
+      "release",
+      "api",
+      "sdk",
+      "copilot",
+      "automation",
+      "stack",
+      "framework",
+      "integration"
+    ],
+    "security": [
+      "security",
+      "breach",
+      "vulnerability",
+      "cve",
+      "exploit",
+      "supply chain",
+      "malware",
+      "phishing",
+      "incident",
+      "zero day",
+      "auth",
+      "privacy"
+    ]
+  },
+  "feeds": [
+    {
+      "name": "Y Combinator Blog",
+      "url": "https://www.ycombinator.com/blog/feed",
+      "category": "Venture / Startups",
+      "bucket": "venture",
+      "keywords": ["startup", "founder", "yc", "demo day"]
+    },
+    {
+      "name": "AVC",
+      "url": "https://avc.com/feed/",
+      "category": "Venture / Startups",
+      "bucket": "venture"
+    },
+    {
+      "name": "Feld Thoughts",
+      "url": "https://feld.com/feed/",
+      "category": "Venture / Startups",
+      "bucket": "venture"
+    },
+    {
+      "name": "Future",
+      "url": "https://future.com/feed/",
+      "category": "Venture / Startups",
+      "bucket": "venture"
+    },
+    {
+      "name": "Lightspeed Venture Partners",
+      "url": "https://lsvp.com/feed/",
+      "category": "Venture / Startups",
+      "bucket": "venture"
+    },
+    {
+      "name": "Sequoia Capital",
+      "url": "https://www.sequoiacap.com/feed/",
+      "category": "Venture / Startups",
+      "bucket": "venture"
+    },
+    {
+      "name": "FirstMark",
+      "url": "https://firstmark.com/feed/",
+      "category": "Venture / Startups",
+      "bucket": "venture"
+    },
+    {
+      "name": "SaaStr",
+      "url": "https://www.saastr.com/feed/",
+      "category": "Venture / Startups",
+      "bucket": "venture",
+      "keywords": ["saas", "growth", "sales", "gtm"]
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry / Tools",
+      "bucket": "industry-tools"
+    },
+    {
+      "name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/feed?category=ai_tools",
+      "category": "Industry / Tools",
+      "bucket": "industry-tools",
+      "keywords": ["launch", "tool", "workflow"]
+    },
+    {
+      "name": "OpenAI Blog",
+      "url": "https://openai.com/blog/rss.xml",
+      "category": "Industry / Tools",
+      "bucket": "industry-tools"
+    },
+    {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "category": "Tech Depth",
+      "bucket": "tech-depth"
+    },
+    {
+      "name": "Eli Bendersky",
+      "url": "https://eli.thegreenplace.net/feeds/all.atom.xml",
+      "category": "Tech Depth",
+      "bucket": "tech-depth"
+    },
+    {
+      "name": "Mitchell Hashimoto",
+      "url": "https://mitchellh.com/feed.xml",
+      "category": "Tech Depth",
+      "bucket": "tech-depth"
+    },
+    {
+      "name": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/feed/",
+      "category": "Security",
+      "bucket": "security"
+    },
+    {
+      "name": "Troy Hunt",
+      "url": "https://www.troyhunt.com/rss/",
+      "category": "Security",
+      "bucket": "security"
+    }
+  ]
+}
